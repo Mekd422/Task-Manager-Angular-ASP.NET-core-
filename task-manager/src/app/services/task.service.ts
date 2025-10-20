@@ -8,7 +8,7 @@ import { Task } from "../models/task.model";
     providedIn: 'root'
 })
 
-export class TakService{
+export class TaskService{
     private apiUrl = 'https://localhost:5001/api/tasks';
 
     constructor(private http:HttpClient) {}
