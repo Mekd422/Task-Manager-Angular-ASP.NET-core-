@@ -1,0 +1,81 @@
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]*/
+[Aa][Rr][Mm]64*/
+
+# Visual Studio / VS Code files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Core specific
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json   # Optional, if you have per-environment configs
+
+# Logs
+*.log
+logs/
+log/
+
+# Generated files
+GeneratedFiles/
+ScaffoldingReadMe.txt
+
+# Dependency folders
+node_modules/
+bower_components/
+packages/
+wwwroot/lib/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+.project.lock.json
+*.nuget.props
+*.nuget.targets
+*.lock.json
+
+# Rider / JetBrains
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~ 
+
+# Publish output
+publish/
+dist/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Resharper / Rider / VS Code cache
+_ReSharper*/
+*.DotSettings.user
+*.dotCover
+.vscode/settings.json
+.vscode/launch.json
+
+# Environment / secrets
+.env
+.env.*
+secrets.json
